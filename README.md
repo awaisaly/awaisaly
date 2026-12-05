@@ -173,6 +173,28 @@ A GenAI workspace that helps users ask, cite, and recall knowledge with confiden
 🔗 <a href="https://knowvio.awaisali.net/" target="_blank">Visit Knowvio</a>
 
 </td>
+
+<td valign="top" width="50%">
+
+### Klymboo — Learning Games for Kids
+
+A playful world where kids learn through games and exploration.
+
+**Highlights**
+
+- Creator of Klymboo
+- Bite-sized learning games across counting, matching, colors, ABC, and Urdu
+- Phone- and tablet-first layout with bright, animated scenery
+- Local child profiles, with a friendly default player named Boo
+
+**Focus:** kids' education, playful UX, animation, mobile-first design
+
+**Stack:** React
+
+🔗 [Visit Klymboo](https://klymboo.awaisali.net/)
+
+</td>
+
 <td width="50%" valign="top">
 
 ### Restaurant Ordering & POS Systems
