@@ -211,7 +211,21 @@ A playful world where kids learn through games and exploration.
 
   🔗 <a href="https://nextorder.co.uk/" target="_blank">Next Order Website</a>
 
-  </td>
+  <td width="50%" valign="top">
+
+  ### ZTNA Security Application
+  Zero Trust Network Access client built with React/TypeScript across web and desktop.
+
+  **Highlights**
+  - Shared UI foundations for web and Electron desktop
+  - Security-focused UX for authentication and access workflows
+  - Stable release cadence and production hardening
+
+  **Stack:** React, TypeScript, Electron
+
+  🔗 <a href="https://www.extremenetworks.com/resources/blogs/what-is-universal-ztna" target="_blank">ZTNA by Extreme Networks</a>
+
+  </td> 
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -260,20 +274,7 @@ UI components and performance improvements for a high-scale photo editing produc
 🔗 <a href="https://www.polarr.com/" target="_blank">Polarr Website</a>
 
 </td>
-<td width="50%" valign="top">
-
-### ZTNA Security Application
-Zero Trust Network Access client built with React/TypeScript across web and desktop.
-
-**Highlights**
-- Shared UI foundations for web and Electron desktop
-- Security-focused UX for authentication and access workflows
-- Stable release cadence and production hardening
-
-**Stack:** React, TypeScript, Electron
-
-🔗 <a href="https://www.extremenetworks.com/resources/blogs/what-is-universal-ztna" target="_blank">ZTNA by Extreme Networks</a>
-
+<td>
 </td>
 </tr>
 </table>
