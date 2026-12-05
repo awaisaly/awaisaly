@@ -194,23 +194,24 @@ A playful world where kids learn through games and exploration.
 🔗 [Visit Klymboo](https://klymboo.awaisali.net/)
 
 </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
 
-<td width="50%" valign="top">
+  ### Restaurant Ordering & POS Systems
+  High-traffic ordering, payments, POS flows, and admin reporting for restaurant operations.
 
-### Restaurant Ordering & POS Systems
-High-traffic ordering, payments, POS flows, and admin reporting for restaurant operations.
+  **Highlights**
+  - Complex menu and modifier architecture
+  - Vouchers, loyalty programs, Stripe, Adyen, and POS integrations
+  - Split payments, kiosk workflows, dine-in layouts, and multi-device flows
+  - API-driven operations tooling for shifts, reporting, settings, and order management
 
-**Highlights**
-- Complex menu and modifier architecture
-- Vouchers, loyalty programs, Stripe, Adyen, and POS integrations
-- Split payments, kiosk workflows, dine-in layouts, and multi-device flows
-- API-driven operations tooling for shifts, reporting, settings, and order management
+  **Stack:** React, TypeScript, REST APIs, Stripe, Adyen, POS integrations
 
-**Stack:** React, TypeScript, REST APIs, Stripe, Adyen, POS integrations
+  🔗 <a href="https://nextorder.co.uk/" target="_blank">Next Order Website</a>
 
-🔗 <a href="https://nextorder.co.uk/" target="_blank">Next Order Website</a>
-
-</td>
+  </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
